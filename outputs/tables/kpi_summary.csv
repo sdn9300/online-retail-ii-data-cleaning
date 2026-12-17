@@ -1,0 +1,20 @@
+KPI,Formatted_Value,Numeric_Value
+Gross Merchandise Sales (£),"£19,643,861.64",19643861.637
+Non-Merchandise Charges (£),"£821,336.75",821336.7509999999
+Gross All Positive Sales (£),"£20,465,198.39",20465198.387999997
+Cancelled Merchandise Value (£),"£-716,462.57",-716462.57
+Net Merchandise Sales Proxy (£),"£18,927,399.07",18927399.066999998
+Merchandise Orders (Unique Invoices),"39,516",39516.0
+Average Order Value - Merchandise (£),£497.11,497.11159117825684
+Merchandise Units Sold,"11,188,061",11188061.0
+Unique Merchandise StockCodes,"4,895",4895.0
+Identifiable Purchasing Customers,"5,852",5852.0
+Cleaned Rows with Missing Customer ID (%),22.76%,22.763098285054927
+Merchandise Revenue Share with Missing Customer ID (%),13.11%,13.109840354145843
+Multi-Order Customer Share (%),72.35%,72.35133287764867
+Top 20% Customer Revenue Share (%),77.15%,77.15083433643377
+SKUs Driving 80% Merchandise Revenue (%),21.2%,21.246169560776302
+Peak Weekday (Merchandise Orders),Thursday,8167.0
+Peak Weekday Full-Day Orders,"8,167",8167.0
+Weekday 10:00-15:59 Order Share (%),66.46%,66.45662516449033
+All-Days 10:00-15:59 Order Share (%),78.11%,78.11266322502277

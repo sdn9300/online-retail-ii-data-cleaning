@@ -1,0 +1,15 @@
+{
+  "audit_scope": "raw_workbook",
+  "raw_rows": 1067371,
+  "clean_rows": 1033036,
+  "within_sheet_duplicates_removed": 12133,
+  "cross_sheet_overlap_removed": 22202,
+  "total_exact_duplicates_removed": 34335,
+  "description_missing_raw": 4382,
+  "missing_customer_id_clean": 235151,
+  "source_sheets": [
+    "Year 2009-2010",
+    "Year 2010-2011"
+  ],
+  "generated_at_utc": "2026-11-30T10:37:39.930219+00:00"
+}

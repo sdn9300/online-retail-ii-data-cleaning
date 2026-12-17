@@ -1,0 +1,6 @@
+TransactionCategory,Row_Count,Unique_Invoices,Total_Quantity,Total_LineValue_GBP,Row_Share_Pct
+Positive Sales,1007912,40076,11205147,20465198.388,97.57
+Cancellation / Return,19104,8292,-476819,-1462050.61,1.85
+Negative-Qty Adjustment,3393,3393,-569314,0.0,0.33
+Zero-Price Transaction,2621,1986,250759,0.0,0.25
+Accounting Adjustment,6,6,6,-147614.08000000002,0.0

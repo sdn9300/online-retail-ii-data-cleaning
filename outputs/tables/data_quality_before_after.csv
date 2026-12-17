@@ -1,0 +1,6 @@
+Quality_Dimension,Before_Cleaning,After_Cleaning,Delta_Or_Status
+Total Transaction Rows,"1,067,371","1,033,036","-34,335 exact duplicates"
+Exact Business-Row Duplicates,"34,335",0,"Within-sheet: 12,133 | Cross-sheet: 22,202"
+Unhandled Missing / Literal 'nan' Descriptions,"4,382",0,Flagged DescriptionMissing & filled cleanly
+Customer ID Preserved as String Identifier,Yes,Yes,"235,151 rows with missing Customer ID retained safely"
+Rows with Explicit Transaction & StockCode Audit,0 (unclassified),"1,033,036 (100%)",Pending StockCode review rows: 0

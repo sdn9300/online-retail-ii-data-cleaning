@@ -1,0 +1,6 @@
+Operation,Rows_Before,Rows_After,Records_Affected,Policy_And_Justification
+Combine worksheets (2009-2010 + 2010-2011),1067371,1067371,1067371,Loaded both Excel sheets and tagged SourceSheet provenance.
+Standardize text & clean missing Description,1067371,1067371,4382,"Used nullable 'string' dtype, stripped whitespace, flagged DescriptionMissing, filled placeholder (0 'nan' literals)."
+Remove within-sheet exact duplicates,1067371,1055238,12133,Removed exact 8-column duplicates independently inside each worksheet before cross-sheet comparison.
+"Remove cross-sheet overlap duplicates (Dec 1-9, 2010)",1055238,1033036,22202,"Removed overlapping Dec 1-9, 2010 business records appearing across both sheets."
+Preserve missing Customer ID rows,1033036,1033036,235151,"Preserved 235,151 rows with missing Customer ID for aggregate revenue; excluded from customer-level RFM."

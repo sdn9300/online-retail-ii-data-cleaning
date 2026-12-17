@@ -1,0 +1,3 @@
+SourceSheet,Rows,Columns,MinInvoiceDate,MaxInvoiceDate,WithinSheetExactDuplicates
+Year 2009-2010,525461,8,2009-12-01 07:45:00,2010-12-09 20:01:00,6865
+Year 2010-2011,541910,8,2010-12-01 08:26:00,2011-12-09 12:50:00,5268
